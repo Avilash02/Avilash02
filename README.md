@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://avilash.me"><img src="https://img.shields.io/badge/Portfolio-1ed760?style=for-the-badge&logo=googlechrome&logoColor=0a0d0c" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/avilash-achar-34b197381/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/avilash-ganesh-achar-34b197381/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:avilashachar@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/avilashachar004_/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://twitter.com/Avilash_Achar"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
